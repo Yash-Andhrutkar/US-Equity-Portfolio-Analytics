@@ -2,7 +2,7 @@ US EQUITY PORTFOLIO ANALYTICS - SUMMARY REPORT
 ================================================
 
 DATA PERIOD
-  2021-11-22 to 2026-11-20 (1255 trading days)
+  2021-11-29 to 2026-11-27 (1255 trading days)
 
 TICKERS
   NVDA, JPM, AMZN, LLY, XOM (Benchmark: ^GSPC)
@@ -15,21 +15,21 @@ PORTFOLIO WEIGHTS
   XOM: 15.0%
 
 PORTFOLIO PERFORMANCE
-  Annualized Return:      29.20%
-  Annualized Volatility:  23.42%
-  Sharpe Ratio:           1.08
+  Annualized Return:      31.04%
+  Annualized Volatility:  23.74%
+  Sharpe Ratio:           1.14
   Max Drawdown:           -25.78%
-  Beta (vs ^GSPC):        1.18
+  Beta (vs ^GSPC):        1.19
 
 PORTFOLIO VS S&P 500
-  Portfolio:  Return 29.20%, Volatility 23.42%, Sharpe 1.08, Max Drawdown -25.78%
-  S&P 500:    Return 8.13%, Volatility 17.30%, Sharpe 0.24, Max Drawdown -25.43%
+  Portfolio:  Return 31.04%, Volatility 23.74%, Sharpe 1.14, Max Drawdown -25.78%
+  S&P 500:    Return 9.45%, Volatility 17.40%, Sharpe 0.31, Max Drawdown -25.43%
 
 RISK CONTRIBUTION
-  Largest contributor to portfolio risk: NVDA (46.8% of total portfolio risk)
+  Largest contributor to portfolio risk: NVDA (48.0% of total portfolio risk)
 
 MOVING-AVERAGE SIGNALS (MA50 / MA200)
-  NVDA: Trend=Bullish, Last Signal=Golden Cross (2025-06-27)
+  NVDA: Trend=Bearish, Last Signal=Death Cross (2026-11-27)
   JPM: Trend=Bullish, Last Signal=Golden Cross (2026-06-05)
   AMZN: Trend=Bullish, Last Signal=Golden Cross (2026-05-06)
   LLY: Trend=Bullish, Last Signal=Golden Cross (2025-11-05)
@@ -42,10 +42,10 @@ MONTE CARLO SIMULATION (10,000 scenarios, 252-day horizon)
   performance and should not be interpreted as predicting what the
   portfolio will actually do.
 
-  Median Terminal Return:         29.34%
-  5th Percentile Terminal Return: -12.26%
-  Simulated Frequency of Loss:    13.5% of simulated scenarios ended below the starting value (a scenario frequency, not a real-world forecast probability)
-  95% VaR:                        12.26%
-  95% CVaR:                       20.20%
+  Median Terminal Return:         31.18%
+  5th Percentile Terminal Return: -11.49%
+  Simulated Frequency of Loss:    12.5% of simulated scenarios ended below the starting value (a scenario frequency, not a real-world forecast probability)
+  95% VaR:                        11.49%
+  95% CVaR:                       19.59%
 
 ================================================
