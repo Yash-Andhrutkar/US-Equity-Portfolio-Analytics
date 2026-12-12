@@ -1,9 +1,9 @@
 Metric,Value
-Mean Terminal Return,0.3579102161964077
-Median Terminal Return,0.3188444741996572
-5th Percentile Return,-0.10974629248954912
-95th Percentile Return,0.9489906729631727
-Probability of Loss,0.1209
-Expected Terminal Wealth,1.3579102161964076
-5th Percentile Wealth,0.8902537075104509
-95th Percentile Wealth,1.9489906729631727
+Mean Terminal Return,0.34972930782863515
+Median Terminal Return,0.3109202558686721
+5th Percentile Return,-0.1149931694973222
+95th Percentile Return,0.9370593186878957
+Probability of Loss,0.1252
+Expected Terminal Wealth,1.3497293078286352
+5th Percentile Wealth,0.8850068305026778
+95th Percentile Wealth,1.9370593186878957
